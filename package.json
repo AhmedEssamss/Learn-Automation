@@ -9,9 +9,13 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.65.1",
     "@reportportal/agent-js-playwright": "^5.5.0",
     "@types/node": "^26.6.6",
-    "allure-playwright": "^3.15.0"
+    "allure-playwright": "^3.15.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "typescript-eslint": "^8.74.0"
   }
 }
