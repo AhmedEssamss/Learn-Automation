@@ -1,0 +1,8 @@
+services:
+  playwright-test:
+    image: playwright-docker
+    build: .
+    volumes:
+      - ./:/projectHome
+    environment:
+      - commandtorun=npx playwright test tests/Spec/LoginWithPOM.spec.ts
